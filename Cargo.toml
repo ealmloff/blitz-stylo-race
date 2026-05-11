@@ -1,0 +1,9 @@
+[package]
+name = "blitz-stylo-race"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+blitz-dom = { git = "https://github.com/DioxusLabs/blitz" }
+blitz-html = { git = "https://github.com/DioxusLabs/blitz" }
